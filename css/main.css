@@ -244,3 +244,5 @@ article.postcard{background:#fff;border:1px solid var(--line);border-radius:16px
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:900px){.glance{grid-template-columns:repeat(2,1fr)}.home-hero::after{background:rgba(41,27,21,.6)}.home-hero h1,.home-hero p.sub{max-width:none}}
 @media(max-width:480px){.glance{grid-template-columns:1fr}}
+
+.nbhd .nbintro{max-width:60ch;margin:0 0 18px;color:var(--gray)}
